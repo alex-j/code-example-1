@@ -1,0 +1,100 @@
+.bottom-div {
+  position: fixed;
+  bottom: 1;
+  left: 1;
+  width: calc(100% - 2px);
+  border-top: 1px solid var(--color-grey);
+  border-radius: 10px;
+  transition: linear 300ms;
+  height: 20px;
+}
+
+.bottom-div-content {
+  display: flex;
+}
+
+.bottom-div-opened {
+  height: 80px;
+}
+
+.bottom-div-opened .bottom-arrow-container {
+  transform: rotate(180deg);
+}
+
+.bottom-arrow-container {
+  text-align: center;
+  transition: 300ms ease;
+}
+
+.button-arrow {
+  height: 19px;
+  width: 19px;
+  padding: 0;
+  margin: 0;
+  display: block;
+  margin: auto;
+  cursor: pointer;
+}
+
+.bottom-arrow {
+  margin: auto;
+  width: 0;
+  height: 0;
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-bottom: 5px solid black;
+}
+
+@media (prefers-color-scheme: dark) {
+  .page {
+    background-color: var(--some-var);
+  }
+}
+
+.bottom-div-other-content {
+  flex-grow: 1;
+}
+.google-sign-container {
+  width: 60px;
+}
+
+.userIcon {
+  border: 1px salmon solid;
+  padding: 10px;
+  height: 20px;
+  width: 20px;
+  text-align: center;
+  border-radius: 50%;
+  transition: all linear 400ms;
+  cursor: pointer;
+}
+
+.userIcon:hover {
+  filter: blur(0.5);
+  background-color: lightgray;
+}
+
+.userTooltip {
+  position: absolute;
+  bottom: 65px;
+  border: 1px solid grey;
+  background-color: white;
+  width: 150px;
+  height: 100px;
+  padding: 5px;
+  right: 10px;
+  visibility: hidden;
+  transition: all linear 350ms;
+  opacity: 0.2;
+  display: grid;
+  grid-template-rows: repeat(3, 1fr);
+}
+
+.userTooltip > div:last-child {
+  grid-row-start: 3;
+}
+
+.visible {
+  visibility: visible;
+  opacity: 1;
+}

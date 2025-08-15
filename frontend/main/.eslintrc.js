@@ -1,0 +1,78 @@
+module.exports = ((/** @type {import('eslint').Linter.Config} */ e) => e)({
+  extends: [
+    'next/core-web-vitals',
+    'next/typescript',
+    'plugin:import/recommended',
+  ],
+  rules: {
+    'import/order': [
+      'error',
+      {
+        groups: [
+          'external',
+          'sibling',
+          'parent',
+          'internal',
+          'builtin',
+          'object',
+          'index',
+          'type',
+        ],
+      },
+    ],
+    'import/namespace': ['error', { allowComputed: true }],
+    'import/no-cycle': 'error',
+    '@typescript-eslint/no-unused-vars': [
+      'warn',
+      {
+        ignoreRestSiblings: true,
+        argsIgnorePattern: '^_',
+        varsIgnorePattern: '^_',
+        caughtErrorsIgnorePattern: '^_',
+      },
+    ],
+    '@stylistic/indent': ['error', 2],
+    'react/jsx-tag-spacing': [
+      'error',
+      {
+        closingSlash: 'never',
+        beforeSelfClosing: 'always',
+        afterOpening: 'never',
+        beforeClosing: 'allow',
+      },
+    ],
+    'react/jsx-curly-spacing': [2, { when: 'never', children: true }],
+    'eol-last': 'error',
+    'require-await': 'off',
+    'no-console': ['warn', { allow: ['warn', 'error'] }],
+    '@stylistic/object-curly-spacing': ['error', 'always'],
+    'space-before-function-paren': ['error', 'always'],
+    '@stylistic/linebreak-style': ['error', 'unix'],
+    '@stylistic/quotes': ['error', 'single'],
+    '@stylistic/jsx-indent': ['error', 2],
+    '@stylistic/jsx-closing-tag-location': ['error', 'tag-aligned'],
+    '@stylistic/jsx-quotes': ['error', 'prefer-single'],
+    '@stylistic/semi': [
+      'error',
+      'always',
+      { omitLastInOneLineBlock: true, omitLastInOneLineClassBody: true },
+    ],
+    '@stylistic/arrow-spacing': ['error', { before: true, after: true }],
+    '@stylistic/max-len': [
+      'warn',
+      { code: 140, ignorePattern: '<svg.*|<mask.*|<path.*' },
+    ],
+    '@stylistic/no-trailing-spaces': 'error',
+    '@stylistic/js/comma-spacing': ['error', { before: false, after: true }],
+    '@stylistic/js/keyword-spacing': ['error', { after: true }],
+    '@stylistic/ts/space-before-blocks': 'error',
+    '@stylistic/js/no-multi-spaces': 'error',
+    '@stylistic/space-infix-ops': 'error',
+    '@stylistic/space-in-parens': ['error', 'never'],
+    '@stylistic/js/key-spacing': ['error', { beforeColon: false }],
+    '@stylistic/ts/type-annotation-spacing': 'error',
+    '@stylistic/member-delimiter-style': 'error',
+    // 'no-multiple-empty-lines': ['error', { 'max': 1, 'maxEOF': 0, 'maxBOF': 0 }]
+  },
+  plugins: ['@stylistic', '@stylistic/ts', '@stylistic/jsx', '@stylistic/js'],
+});

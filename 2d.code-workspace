@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "backend/2d-core"
+		},
+		{
+			"path": "frontend/main"
+		}
+	],
+	"settings": {
+	}
+}

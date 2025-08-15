@@ -1,0 +1,9 @@
+{
+  "files.exclude": {
+    "**/.git": false
+  },
+  "editor.guides.bracketPairs": "active",
+  "eslint.useFlatConfig": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "typescript.format.insertSpaceAfterOpeningAndBeforeClosingEmptyBraces": false
+}
