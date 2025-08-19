@@ -1,0 +1,4 @@
+backend/.volumes
+
+backend/.env*
+!backend/.env.example

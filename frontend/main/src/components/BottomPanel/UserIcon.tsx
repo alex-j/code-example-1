@@ -4,7 +4,7 @@ import { AuthContext } from '@/app/auth/provider';
 import { ApiAuth } from '@/shared/api/auth';
 
 
-export function UserIcon () {
+export function UserIcon() {
   const { user, loggedIn, setUser } = useContext(AuthContext);
   const [showTooltip, setShowTooltip] = useState(false);
 
@@ -50,7 +50,7 @@ export function UserIcon () {
           <a href='' onClick={handleLogout}>Log out</a>
         </div>
       </div>
-      <div ref={circleDivRef} className={styles.userIcon} onClick={() => setShowTooltip(v => !v)}>
+      <div id="user-circle-icon" ref={circleDivRef} className={styles.userIcon} onClick={() => setShowTooltip(v => !v)}>
         {firstLetter}
       </div>
     </>
